@@ -12,21 +12,21 @@ export function InteractionOverlay({ active }: InteractionOverlayProps) {
     <motion.div
       initial={{ opacity: 0 }}
       animate={{ opacity: active ? 1 : 0.8 }}
-      transition={{ duration: 0.5, ease: "easeOut" }}
-      className="pointer-events-none absolute inset-0 flex items-end justify-between rounded-[36px] border border-white/10 bg-[radial-gradient(circle_at_top,_rgba(91,140,255,0.20),_transparent_55%)] p-6"
+      transition={{ duration: 0.45, ease: "easeOut" }}
+      className="pointer-events-none absolute inset-0 flex items-end justify-between rounded-[36px] border border-white/10 bg-[radial-gradient(circle_at_top,_rgba(91,140,255,0.2),_transparent_56%)] p-5 sm:p-6"
     >
-      <div className="max-w-md rounded-[24px] border border-white/10 bg-slate-950/40 px-4 py-3 backdrop-blur-xl">
-        <p className="text-xs font-semibold uppercase tracking-[0.3em] text-cyan-300">
-          Signature Interaction
+      <div className="max-w-md rounded-[24px] border border-white/10 bg-slate-950/45 px-4 py-3 shadow-[0_10px_35px_rgba(2,6,23,0.28)] backdrop-blur-2xl">
+        <p className="text-[11px] font-semibold uppercase tracking-[0.34em] text-cyan-300/90">
+          Structured Intelligence
         </p>
-        <p className="mt-2 text-sm leading-7 text-slate-200">
-          Structure emerges from motion. Scroll to guide the intelligence core
-          into form.
+        <p className="mt-2 text-sm leading-7 text-slate-200/95">
+          Signals converge into a stable representation that can be reviewed,
+          reasoned over, and operationalized with confidence.
         </p>
       </div>
-      <div className="flex items-center gap-2 rounded-full border border-white/10 bg-slate-950/40 px-3 py-2 text-sm text-slate-200 backdrop-blur-xl">
+      <div className="flex items-center gap-2 rounded-full border border-white/10 bg-slate-950/45 px-3 py-2 text-sm font-medium text-slate-200 shadow-[0_8px_24px_rgba(2,6,23,0.22)] backdrop-blur-xl">
         <Sparkles size={14} className="text-cyan-300" />
-        Interactive
+        Interactive Model
       </div>
     </motion.div>
   );

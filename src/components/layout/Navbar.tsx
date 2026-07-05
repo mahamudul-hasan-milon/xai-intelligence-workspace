@@ -31,12 +31,15 @@ export function Navbar({ className }: NavbarProps) {
             </div>
           </Link>
 
-          <nav className="hidden items-center gap-8 md:flex">
+          <nav
+            aria-label="Primary"
+            className="hidden items-center gap-8 md:flex"
+          >
             {navigationItems.map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
-                className="text-sm font-medium text-textSecondary transition-colors hover:text-textPrimary"
+                className="rounded-full px-2 py-1 text-sm font-medium text-textSecondary transition-colors duration-200 hover:text-textPrimary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
               >
                 {item.label}
               </Link>

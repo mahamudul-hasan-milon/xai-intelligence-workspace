@@ -22,17 +22,27 @@ export function Topbar() {
 
       <div className="flex items-center gap-3">
         <label className="flex items-center gap-2 rounded-full border border-border bg-background px-3 py-2 text-sm text-textSecondary">
-          <Search size={15} />
+          <Search size={15} aria-hidden="true" />
           <input
+            type="search"
+            aria-label="Search dashboard"
             className="w-32 bg-transparent outline-none sm:w-44"
             placeholder="Search"
           />
         </label>
-        <button className="rounded-full border border-border bg-background p-2 text-textSecondary transition-colors hover:text-textPrimary">
-          <Bell size={16} />
+        <button
+          type="button"
+          aria-label="Notifications"
+          className="rounded-full border border-border bg-background p-2 text-textSecondary transition-colors hover:text-textPrimary"
+        >
+          <Bell size={16} aria-hidden="true" />
         </button>
-        <button className="rounded-full border border-border bg-background p-2 text-textSecondary transition-colors hover:text-textPrimary">
-          <Settings2 size={16} />
+        <button
+          type="button"
+          aria-label="Settings"
+          className="rounded-full border border-border bg-background p-2 text-textSecondary transition-colors hover:text-textPrimary"
+        >
+          <Settings2 size={16} aria-hidden="true" />
         </button>
       </div>
     </motion.div>

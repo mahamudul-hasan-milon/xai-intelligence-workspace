@@ -55,8 +55,10 @@ export function HeroContent() {
         variants={item}
         className="mt-8 flex flex-wrap items-center gap-4"
       >
-        <Button>Explore Platform</Button>
-        <Button variant="secondary">Request Demo</Button>
+        <Button type="button">Explore Platform</Button>
+        <Button type="button" variant="secondary">
+          Request Demo
+        </Button>
       </motion.div>
     </motion.div>
   );
